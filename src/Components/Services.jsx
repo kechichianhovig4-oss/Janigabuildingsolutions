@@ -391,78 +391,102 @@ function Services() {
             </section>
 
           </main>
-
-          {/* Footer */}
-          <footer className="text-slate-400" style={{ backgroundColor: brandNavy }}>
-            <div className="mx-auto max-w-7xl px-6 py-16 lg:px-8">
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
-                {/* Company Info */}
-                <div>
-                  <div className="mb-6">
-                    <h3 className="text-2xl font-black text-white tracking-wider">JANIGA<span style={{ color: brandOrange }}>.</span></h3>
-                    <p className="text-xs font-bold tracking-widest uppercase mt-1" style={{ color: brandOrange }}>Building Solutions</p>
+        {/* Footer */}
+        <footer className="text-slate-400" style={{ backgroundColor: brandNavy }}>
+          <div className="mx-auto max-w-7xl px-6 py-16 lg:px-8">
+            
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+              {/* Company Info */}
+              <div>
+                <div className="flex items-center gap-3 mb-6">
+                  <div className="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center">
+                    <span className="material-symbols-outlined" style={{ color: brandOrange }}>home_repair_service</span>
                   </div>
-                  <p className="text-sm text-slate-300 leading-relaxed mb-6">
-                    A New Jersey family fixing New Jersey homes. Licensed, insured, and dedicated to honest workmanship.
+                  <p className="text-sm text-slate-300 leading-tight">
+                    A New Jersey family<br />fixing New Jersey homes.
                   </p>
-                  <div className="space-y-3 text-sm">
-                    <p className="flex items-start gap-2">
-                      <span className="material-symbols-outlined text-sm mt-0.5" style={{ color: brandOrange }}>location_on</span>
-                      <span>77 PARK AVE, HOBOKEN, NJ 07030</span>
-                    </p>
-                    <p className="flex items-center gap-2">
-                      <span className="material-symbols-outlined text-sm" style={{ color: brandOrange }}>call</span>
-                      <a href="tel:9854018276" className="hover:text-white transition-colors">(985)-401-8276</a>
-                    </p>
-                    <p className="flex items-center gap-2">
-                      <span className="material-symbols-outlined text-sm" style={{ color: brandOrange }}>mail</span>
-                      <a href="mailto:info@janigabuildingsolutions.com" className="hover:text-white transition-colors">info@janigabuildingsolutions.com</a>
-                    </p>
-                  </div>
                 </div>
-
-                {/* Services Links (Removed Electrical & Emergency) */}
-                <div>
-                  <h3 className="text-white font-bold text-sm uppercase tracking-widest mb-6">Services</h3>
-                  <ul className="space-y-3 text-sm font-semibold">
-                    <li><Link to="/services/air-conditioning" className="hover:text-white transition-colors">Air Conditioning</Link></li>
-                    <li><Link to="/services/heating" className="hover:text-white transition-colors">Heating</Link></li>
-                    <li><Link to="/services/plumbing" className="hover:text-white transition-colors">Plumbing</Link></li>
-                    <li><Link to="/services/remodeling" className="hover:text-white transition-colors">Remodel & Construction</Link></li>
-                  </ul>
-                </div>
-
-                {/* Company Links (Removed Careers) */}
-                <div>
-                  <h3 className="text-white font-bold text-sm uppercase tracking-widest mb-6">Company</h3>
-                  <ul className="space-y-3 text-sm font-semibold">
-                    <li><Link to="/about" className="hover:text-white transition-colors">About Us</Link></li>
-                    <li><Link to="/projects" className="hover:text-white transition-colors">Projects</Link></li>
-                    <li><Link to="/contact" className="hover:text-white transition-colors">Contact</Link></li>
-                  </ul>
-                </div>
-
-                {/* Legal Links (Removed Accessibility) */}
-                <div>
-                  <h3 className="text-white font-bold text-sm uppercase tracking-widest mb-6">Legal</h3>
-                  <ul className="space-y-3 text-sm font-semibold">
-                    <li><Link to="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link></li>
-                    <li><Link to="/terms" className="hover:text-white transition-colors">Terms of Service</Link></li>
-                    <li><Link to="/refund-policy" className="hover:text-white transition-colors">Refund Policy</Link></li>
-                  </ul>
+                <div className="space-y-3 text-sm text-slate-300">
+                  <p className="flex items-center gap-3">
+                    <span className="material-symbols-outlined text-sm" style={{ color: brandOrange }}>call</span>
+                    (985)-401-8276
+                  </p>
+                  <p className="flex items-center gap-3">
+                    <span className="material-symbols-outlined text-sm" style={{ color: brandOrange }}>mail</span>
+                    info@janigabuildingsolutions.com
+                  </p>
+                  <p className="flex items-start gap-3">
+                    <span className="material-symbols-outlined text-sm mt-0.5" style={{ color: brandOrange }}>location_on</span>
+                    77 PARK AVE, HOBOKEN, NJ 07030
+                  </p>
                 </div>
               </div>
 
-              {/* Footer Bottom */}
-              <div className="mt-16 pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4 text-sm text-slate-400">
-                <p>© {new Date().getFullYear()} Janiga Building Solutions. All rights reserved.</p>
+              {/* Services Links */}
+              <div>
+                <h3 className="text-white font-bold text-xs uppercase tracking-widest mb-6">Services</h3>
+                <ul className="space-y-3 text-sm font-semibold">
+                  <li><Link to="/services/air-conditioning" className="hover:text-white transition-colors">Air Conditioning</Link></li>
+                  <li><Link to="/services/heating" className="hover:text-white transition-colors">Heating</Link></li>
+                  <li><Link to="/services/plumbing" className="hover:text-white transition-colors">Plumbing</Link></li>
+                  <li><Link to="/services/remodeling" className="hover:text-white transition-colors">Remodel & Construction</Link></li>
+                </ul>
+              </div>
+
+              {/* Company Links */}
+              <div>
+                <h3 className="text-white font-bold text-xs uppercase tracking-widest mb-6">Company</h3>
+                <ul className="space-y-3 text-sm font-semibold">
+                  <li><Link to="/about" className="hover:text-white transition-colors">About</Link></li>
+                  <li><Link to="/projects" className="hover:text-white transition-colors">Projects</Link></li>
+                  <li><Link to="/contact" className="hover:text-white transition-colors">Contact</Link></li>
+                </ul>
+              </div>
+
+              {/* Legal & Policies */}
+              <div>
+                <h3 className="text-white font-bold text-xs uppercase tracking-widest mb-6">Legal & Policies</h3>
+                <ul className="space-y-3 text-sm font-semibold">
+                  <li><Link to="/privacy" className="hover:text-white transition-colors">Privacy Statement</Link></li>
+                  <li><Link to="/terms" className="hover:text-white transition-colors">Terms of Service</Link></li>
+                  <li><Link to="/refund-policy" className="hover:text-white transition-colors">Refund Policy</Link></li>
+                </ul>
+              </div>
+            </div>
+
+            {/* Footer Bottom */}
+            <div className="mt-16 pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400 font-medium">
+              <p>© {new Date().getFullYear()} Janiga Building Solutions. All rights reserved.</p>
+              
+              {/* Social Links & License Info */}
+              <div className="flex items-center gap-6">
+                <a 
+                  href="https://www.linkedin.com/in/your-profile" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 hover:text-white transition-colors group"
+                  aria-label="LinkedIn"
+                >
+                  <svg 
+                    xmlns="http://www.w3.org/2000/svg" 
+                    width="18" 
+                    height="18" 
+                    viewBox="0 0 24 24" 
+                    fill="currentColor"
+                    className="group-hover:scale-110 transition-transform"
+                  >
+                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                  </svg>
+                  <span className="hidden sm:inline">LinkedIn</span>
+                </a>
                 <p className="flex items-center gap-1">
                   <span className="material-symbols-outlined text-sm">verified_user</span>
-                  Licensed & Insured in NJ
+                  Licensed & Insured in New Jersey
                 </p>
               </div>
             </div>
-          </footer>
+          </div>
+        </footer>
         </div>
       </div>
 

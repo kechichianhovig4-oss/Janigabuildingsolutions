@@ -30,6 +30,9 @@ function HomePage() {
   const brandNavy = "#0B1F3A";
   const brandOrange = "#F26B21";
 
+  // LinkedIn profile URL
+  const linkedInUrl = "https://www.linkedin.com/in/your-profile"; // Replace with actual LinkedIn URL
+
   return (
     <div className="bg-[#f8f9fa] font-sans text-slate-800 min-h-screen flex flex-col">
       <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
@@ -482,10 +485,33 @@ function HomePage() {
             {/* Footer Bottom */}
             <div className="mt-16 pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500 font-medium">
               <p>© {new Date().getFullYear()} Janiga Building Solutions. All rights reserved.</p>
-              <p className="flex items-center gap-1">
-                <span className="material-symbols-outlined text-sm">verified_user</span>
-                Licensed & Insured in New Jersey
-              </p>
+              
+              {/* Social Links & License Info */}
+              <div className="flex items-center gap-6">
+                <a 
+                  href={linkedInUrl} 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 hover:text-white transition-colors group"
+                  aria-label="LinkedIn"
+                >
+                  <svg 
+                    xmlns="http://www.w3.org/2000/svg" 
+                    width="18" 
+                    height="18" 
+                    viewBox="0 0 24 24" 
+                    fill="currentColor"
+                    className="group-hover:scale-110 transition-transform"
+                  >
+                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                  </svg>
+                  <span className="hidden sm:inline">LinkedIn</span>
+                </a>
+                <p className="flex items-center gap-1">
+                  <span className="material-symbols-outlined text-sm">verified_user</span>
+                  Licensed & Insured in New Jersey
+                </p>
+              </div>
             </div>
           </div>
         </footer>
